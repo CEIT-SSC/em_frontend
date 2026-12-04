@@ -39,11 +39,11 @@ const Footer = () => {
           referrerPolicy="origin"
           target="_blank"
           rel="noopener noreferrer"
-          href="https://trustseal.enamad.ir/?id=646452&Code=uXSQCvKAnSeeLLUoP1E49sAEwGKLDzq4"
+          href="https://trustseal.enamad.ir/?id=8973278&Code=iYoXgoGlwxFdKkxZUaWtSMYKEIdUC672"
         >
           <img
             referrerPolicy="origin"
-            src="https://trustseal.enamad.ir/logo.aspx?id=646452&Code=uXSQCvKAnSeeLLUoP1E49sAEwGKLDzq4"
+            src="https://trustseal.enamad.ir/logo.aspx?id=8973278&Code=iYoXgoGlwxFdKkxZUaWtSMYKEIdUC672"
             alt="نماد اعتماد الکترونیکی"
             className="cursor-pointer"
           />
