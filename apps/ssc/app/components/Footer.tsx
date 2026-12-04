@@ -38,7 +38,7 @@ const Footer = () => {
         <a
           referrerPolicy="origin"
           target="_blank"
-          rel="noopener noreferrer"
+          rel="noopener"
           href="https://trustseal.enamad.ir/?id=8973278&Code=iYoXgoGlwxFdKkxZUaWtSMYKEIdUC672"
         >
           <img
