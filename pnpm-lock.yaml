@@ -16,6 +16,40 @@ importers:
         specifier: ^2.5.6
         version: 2.5.6
 
+  apps/bit-o-byte:
+    dependencies:
+      '@ssc/core':
+        specifier: workspace:*
+        version: link:../../packages/core
+      '@ssc/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+      clsx:
+        specifier: ^2.1.1
+        version: 2.1.1
+      next:
+        specifier: 16.3.4
+        version: 16.3.4(@types/node@22.18.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      react:
+        specifier: 19.2.8
+        version: 19.2.8
+      react-dom:
+        specifier: 19.2.8
+        version: 19.2.8(react@19.2.8)
+    devDependencies:
+      '@types/node':
+        specifier: ^22.18.0
+        version: 22.18.0
+      '@types/react':
+        specifier: ^19.1.12
+        version: 19.1.12
+      '@types/react-dom':
+        specifier: ^19.1.9
+        version: 19.1.9(@types/react@19.1.12)
+      typescript:
+        specifier: ^5.9.2
+        version: 5.9.2
+
   apps/game_craft:
     dependencies:
       '@ant-design/icons':
