@@ -33,7 +33,7 @@ body {
     width: auto;
     min-height: 100vh;
     font-family: var(--font-estedad), var(--font-vazirmatn), sans-serif;
-    background-color: lightyellow;
+    background-color: #f8fafc;
     overflow: auto;
     overflow-x: hidden;
     -ms-overflow-style: none; /* IE and Edge */
@@ -70,7 +70,7 @@ body {
   width: auto;
   min-height: 100vh;
   font-family: var(--font-estedad), var(--font-vazirmatn), sans-serif;
-  background-color: lightyellow;
+  background-color: #f8fafc;
   overflow: auto;
   overflow-x: hidden;
   -ms-overflow-style: none; /* IE and Edge */
@@ -91,9 +91,9 @@ body {
 /* Custom Toastify Styles */
 .custom-toast-container .Toastify__toast {
   background: #ffffff;
-  border: 2px solid #3c3a7d;
+  border: 2px solid #23264D;
   border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(60, 58, 125, 0.15);
+  box-shadow: 0 4px 12px rgba(35, 38, 77, 0.15);
   font-family: var(--font-estedad), var(--font-vazirmatn), sans-serif;
   font-weight: 500;
   color: #000000d9;
@@ -101,23 +101,23 @@ body {
 }
 
 .custom-toast-container .Toastify__toast--success {
-  border-color: #01B582;
-  background: linear-gradient(135deg, #ffffff 0%, #f0fdf9 100%);
+  border-color: #0D9488;
+  background: linear-gradient(135deg, #ffffff 0%, #f0fdfa 100%);
 }
 
 .custom-toast-container .Toastify__toast--error {
-  border-color: #ff4d4f;
+  border-color: #DC3626;
   background: linear-gradient(135deg, #ffffff 0%, #fef2f2 100%);
 }
 
 .custom-toast-container .Toastify__toast--warning {
-  border-color: #faad14;
+  border-color: #F59E0B;
   background: linear-gradient(135deg, #ffffff 0%, #fffbeb 100%);
 }
 
 .custom-toast-container .Toastify__toast--info {
-  border-color: #3c3a7d;
-  background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 100%);
+  border-color: #0F6B88;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
 }
 
 .custom-toast-container .Toastify__progress-bar {
@@ -125,23 +125,23 @@ body {
 }
 
 .custom-toast-container .Toastify__progress-bar--success {
-  background: #01B582;
+  background: #0D9488;
 }
 
 .custom-toast-container .Toastify__progress-bar--error {
-  background: #ff4d4f;
+  background: #DC3626;
 }
 
 .custom-toast-container .Toastify__progress-bar--warning {
-  background: #faad14;
+  background: #F59E0B;
 }
 
 .custom-toast-container .Toastify__progress-bar--info {
-  background: #3c3a7d;
+  background: #0F6B88;
 }
 
 .custom-toast-container .Toastify__close-button {
-  color: #3c3a7d;
+  color: #23264D;
   opacity: 0.7;
 }
 
@@ -151,29 +151,29 @@ body {
 
 /* Dark mode support */
 .dark .custom-toast-container .Toastify__toast {
-  background: #262626;
+  background: #1B1D36;
   color: #ffffffd9;
-  border-color: #4c4a8d;
+  border-color: #30356B;
 }
 
 .dark .custom-toast-container .Toastify__toast--success {
-  border-color: #01B582;
-  background: linear-gradient(135deg, #262626 0%, #0f2420 100%);
+  border-color: #0D9488;
+  background: linear-gradient(135deg, #1B1D36 0%, #0f2420 100%);
 }
 
 .dark .custom-toast-container .Toastify__toast--error {
-  border-color: #ff4d4f;
-  background: linear-gradient(135deg, #262626 0%, #2d1b1b 100%);
+  border-color: #DC3626;
+  background: linear-gradient(135deg, #1B1D36 0%, #2d1b1b 100%);
 }
 
 .dark .custom-toast-container .Toastify__toast--warning {
-  border-color: #faad14;
-  background: linear-gradient(135deg, #262626 0%, #2d2416 100%);
+  border-color: #F59E0B;
+  background: linear-gradient(135deg, #1B1D36 0%, #2d2416 100%);
 }
 
 .dark .custom-toast-container .Toastify__toast--info {
-  border-color: #4c4a8d;
-  background: linear-gradient(135deg, #262626 0%, #1a1a2e 100%);
+  border-color: #0F6B88;
+  background: linear-gradient(135deg, #1B1D36 0%, #142538 100%);
 }
 
 .dark .custom-toast-container .Toastify__close-button {

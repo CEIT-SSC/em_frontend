@@ -74,7 +74,7 @@ export function useGoftino() {
         window.Goftino?.setUser({
           email: user.email,
           name: user.name,
-          tags: ["gamecraft", "user"],
+          tags: ["futureweb", "user"],
           forceUpdate: true,
         });
       }

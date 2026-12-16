@@ -52,6 +52,52 @@ interface WorkshopCardProps {
 const isRTL = (text?: string) =>
   !!text && /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(text);
 
+function PosterFrame({ src, sizes }: { src: string; sizes?: string }) {
+  return (
+    <>
+      <div
+        aria-hidden
+        style={{
+          position: "absolute",
+          inset: 0,
+          backgroundColor: "#111326",
+          overflow: "hidden",
+        }}
+      >
+        <Image
+          src={src}
+          alt=""
+          fill
+          style={{
+            objectFit: "cover",
+            filter: "blur(16px) brightness(0.4)",
+            transform: "scale(1.12)",
+          }}
+          sizes={sizes}
+        />
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            backgroundColor: "rgba(10, 12, 26, 0.4)",
+          }}
+        />
+      </div>
+      <Image
+        src={src}
+        alt="workshop"
+        fill
+        style={{
+          objectFit: "contain",
+          padding: "8px",
+          zIndex: 1,
+        }}
+        sizes={sizes}
+      />
+    </>
+  );
+}
+
 export function WorkshopCard({
   presentation,
   workshopImage,
@@ -74,8 +120,8 @@ export function WorkshopCard({
     return itemInCart !== undefined;
   }, [itemInCart]);
 
-  // Color palette
-  const colorStripes = ["#4CAF50", "#2196F3", "#FFC107", "#F44336"];
+  // Color palette (Webinar poster: Indigo, Go Cyan, Laravel Red, Amber)
+  const colorStripes = ["#23264D", "#00ADD8", "#DC3626", "#F59E0B"];
 
   const buttonText = useMemo(() => {
     if (!isAuthenticated) return t("workshop.loginToContinue");
@@ -211,18 +257,13 @@ export function WorkshopCard({
         <div
           style={{
             position: "relative",
-            // paddingTop: "56.25%", // 16:9 aspect ratio
             paddingTop: "100%", // square
+            overflow: "hidden",
           }}
         >
-          {/* Workshop Image */}
-          <Image
-            src={presentation.poster || workshopImage}
-            alt="workshop"
-            fill
-            style={{
-              objectFit: "cover",
-            }}
+          {/* Workshop Image fitted over darkened backdrop */}
+          <PosterFrame
+            src={presentation.poster || workshopImage || "/images/course.png"}
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           />
 
@@ -234,7 +275,7 @@ export function WorkshopCard({
               left: 0,
               right: 0,
               display: "flex",
-              zIndex: 1,
+              zIndex: 2,
             }}
           >
             {colorStripes.map((color, index) => (
@@ -251,6 +292,7 @@ export function WorkshopCard({
               position: "absolute",
               bottom: "16px",
               right: "16px",
+              zIndex: 2,
             }}
           >
             <AntButton
@@ -600,11 +642,9 @@ export function WorkshopCard({
               overflow: "hidden",
             }}
           >
-            <Image
+            <PosterFrame
               src={presentation.poster}
-              alt="workshop"
-              fill
-              style={{ objectFit: "cover" }}
+              sizes="(max-width: 768px) 100vw, 700px"
             />
             {/* Colored Stripes */}
             <div
@@ -614,6 +654,7 @@ export function WorkshopCard({
                 left: 0,
                 right: 0,
                 display: "flex",
+                zIndex: 2,
               }}
             >
               {colorStripes.map((color, index) => (

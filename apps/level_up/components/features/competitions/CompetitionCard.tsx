@@ -88,7 +88,7 @@ export function CompetitionCard({
   // }, [itemInCart]);
 
   // Color palette
-  const colorStripes = ["#4CAF50", "#2196F3", "#FFC107", "#F44336"];
+  const colorStripes = ["#23264D", "#00ADD8", "#DC3626", "#F59E0B"];
 
   // const buttonText = useMemo(() => {
   //   if (!isAuthenticated) return t("workshop.loginToContinue");

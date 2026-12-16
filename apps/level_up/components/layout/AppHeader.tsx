@@ -13,9 +13,8 @@ import {
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { useTranslations, useLocale } from "next-intl";
-import { MenuOutlined, MoonFilled, SunFilled } from "@ant-design/icons";
+import { MenuOutlined } from "@ant-design/icons";
 import Image from "next/image";
-import { useTheme } from "next-themes";
 import { useResponsive } from "../../lib/hooks/useResponsive";
 import AppDrawer from "../../components/layout/AppDrawer";
 import { customColors } from "../../config/colors";
@@ -41,7 +40,6 @@ export function AppHeader() {
   const { token } = useToken();
   const t = useTranslations("app");
   const screens = useResponsive();
-  const { theme, setTheme } = useTheme();
   const { playSound } = useSound();
   const mainNavigations = useMainNavigations();
   const { isLoading, isAuthenticated, user } = useAuth();
@@ -145,18 +143,6 @@ export function AppHeader() {
               style={{ height: "100%" }}
               gap="small"
             >
-              <Button
-                type="text"
-                shape="circle"
-                onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-                size="large"
-              >
-                {theme === "dark" ? (
-                  <MoonFilled style={{ color: "white" }} />
-                ) : (
-                  <SunFilled style={{ color: "white" }} />
-                )}
-              </Button>
               <Switch
                 checkedChildren="En"
                 unCheckedChildren="Fa"

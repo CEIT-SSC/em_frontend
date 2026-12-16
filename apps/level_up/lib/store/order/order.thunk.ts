@@ -18,7 +18,9 @@ export const createAndCheckoutThunk = createAppAsyncThunk(
   async (itemIds: number[], thunkAPI) => {
     try {
       const response = await thunkAPI
-        .dispatch(checkoutThunk(Number(process.env.GAME_CRAFT_SSC_EVENT_ID)))
+        .dispatch(
+          checkoutThunk(Number(process.env.GAME_CRAFT_SSC_EVENT_ID || 202610))
+        )
         .unwrap();
       return thunkAPI.fulfillWithValue(response);
     } catch (error) {

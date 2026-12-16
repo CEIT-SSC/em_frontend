@@ -1,8 +1,8 @@
-// Custom brand colors for the application
+// Custom brand colors inspired by the FutureWeb webinar poster
 export const customColors = {
-  colorAction: "#FF6B35",  // Bright orange-red action
-  colorPrimary: "#1E1E5A", // Deep royal navy
-  colorOfflineWorkshop: "#3C4F76", // Cool blue-gray
+  colorAction: "#DC3626", // Laravel & Rust vermilion red-orange
+  colorPrimary: "#23264D", // Deep PHP origami indigo
+  colorOfflineWorkshop: "#0F6B88", // Go gopher deep cerulean teal
 } as const;
 
 

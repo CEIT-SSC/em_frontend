@@ -1,11 +1,7 @@
 "use client";
 
-import { Button, Col, Flex, Row, Typography } from "antd";
-import Image from "next/image";
-import { useRouter as useNextIntlRouter } from "../../../lib/navigation";
+import { Col, Flex, Row, Typography } from "antd";
 import { useTranslations } from "next-intl";
-import { customColors } from "../../../config/colors";
-import { useRouter } from "@bprogress/next";
 
 interface AboutUsProps {
   padding?: string;
@@ -16,9 +12,6 @@ export function AboutUs({
   padding = "3rem 2rem",
   backgroundColor,
 }: AboutUsProps) {
-  const router = useRouter({
-    customRouter: useNextIntlRouter,
-  });
   const t = useTranslations("app");
 
   return (
@@ -58,14 +51,6 @@ export function AboutUs({
                 {t("aboutUs.description")}
               </Typography.Paragraph>
             </Flex>
-            <Button
-              type="primary"
-              size="large"
-              style={{ backgroundColor: customColors.colorAction }}
-              onClick={() => router.push("/staffs")}
-            >
-              {t("buttons.staffs")}
-            </Button>
           </Flex>
         </Col>
       </Row>
