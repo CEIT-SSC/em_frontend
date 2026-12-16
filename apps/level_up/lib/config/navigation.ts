@@ -23,17 +23,17 @@ export const useMainNavigations = (): NavigationItem[] => {
       route: "/faq",
     },
     {
-      name: t("staffs"),
-      route: "/staffs",
-    },
-    {
       name: t("gallery"),
       route: "/gallery",
     },
-    {
-      name: t("sponsors"),
-      route: "/sponsor",
-    },
+    // {
+    //   name: t("staffs"),
+    //   route: "/staffs",
+    // },
+    // {
+    //   name: t("sponsors"),
+    //   route: "/sponsor",
+    // },
     // {
     //   name: t("dashboard"),
     //   route: "/dashboard/shopping-bag",

@@ -6,10 +6,9 @@ import { WorkshopGrid } from "./WorkshopGrid";
 import { useTranslations } from "next-intl";
 import { useResponsive } from "../../../lib/hooks/useResponsive";
 import { useEffect, useMemo, useState } from "react";
-import { PresentationsList, PresentationType } from "@ssc/core";
+import { PresentationsList } from "@ssc/core";
 import { clientApi } from "lib/api/client/clientApi";
 import { eventId } from "lib/utils/constants";
-import {customColors} from "../../../config/colors";
 
 const { useToken } = theme;
 
@@ -33,12 +32,7 @@ export function OnlineWorkshop({
 
   useEffect(() => {
     clientApi.presentations
-      .getPresentationsList(
-        eventId,
-        undefined,
-        undefined,
-        PresentationType.TALK
-      )
+      .getPresentationsList(eventId)
       .then((response) => {
         if (response.status === 200) {
           const filteredData = response.data.data;
@@ -102,7 +96,7 @@ export function OnlineWorkshop({
         backgroundColor: backgroundColor,
       }}
     >
-      <Wave width="100%" height="auto" fill={customColors.colorOfflineWorkshop} />
+      <Wave width="100%" height="auto" fill={token.colorPrimary} />
       <Flex
         vertical
         align="center"
@@ -126,7 +120,9 @@ export function OnlineWorkshop({
         </Typography.Title>
 
         <Flex
-            style={{
+          justify="center"
+          style={{
+            width: "100%",
             marginBottom: "2rem",
           }}
         >
@@ -134,12 +130,6 @@ export function OnlineWorkshop({
         </Flex>
 
       </Flex>
-      <Wave
-        width="100%"
-        height="auto"
-        fill={token.colorPrimary}
-        style={{ transform: "scaleY(-1) translateY(-2px)" }}
-      />
     </Flex>
   );
 }

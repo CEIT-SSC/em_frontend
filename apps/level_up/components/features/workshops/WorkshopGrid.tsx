@@ -15,6 +15,7 @@ export function WorkshopGrid({
 }: WorkshopGridProps) {
   return (
     <Row
+      justify="center"
       gutter={[
         { xs: 16, sm: 20, md: 24, lg: 24 },
         { xs: 16, sm: 20, md: 24, lg: 24 },

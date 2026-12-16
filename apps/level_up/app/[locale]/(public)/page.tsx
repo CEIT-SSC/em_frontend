@@ -3,14 +3,10 @@
 import { Flex, theme } from "antd";
 import { GameCraftIntro } from "../../../components/features/home/GameCraftIntro";
 import { AboutUs } from "../../../components/features/home/AboutUs";
-import { OfflineWorkshop } from "../../../components/features/workshops/OfflineWorkshop";
 import { OnlineWorkshop } from "../../../components/features/workshops/OnlineWorkshop";
-import { Sponsors } from "../../../components/features/home/Sponsors";
 import Wave from "../../../components/common/Wave";
 import { useResponsive } from "../../../lib/hooks/useResponsive";
 import { customColors } from "../../../config/colors";
-import WelcomePopup from "../../../components/features/popup/WelcomePopup";
-import { CompetitionsList } from "components/features/competitions/CompetitonsList";
 
 const { useToken } = theme;
 
@@ -21,7 +17,6 @@ export default function HomePage() {
 
   return (
     <>
-      {/*<WelcomePopup />*/}
       <Flex
         align="center"
         justify="center"
@@ -30,50 +25,18 @@ export default function HomePage() {
           width: "100%",
         }}
       >
-        {/* GameCraft Introduction Section */}
+        {/* Intro Section */}
         <GameCraftIntro
           padding={homeViewPadding}
           backgroundColor={token.colorPrimary}
         />
-        {/*<Wave width="100%" height="auto" fill={token.colorPrimary} />*/}
 
-        {/*Timeline and Prizes Section*/}
-        {/*<GameCraftTimeline*/}
-        {/*  padding={homeViewPadding}*/}
-        {/*  backgroundColor={token.colorBgBase}*/}
-        {/*/>*/}
-        {/*<Prizes padding={homeViewPadding} backgroundColor={token.colorBgBase} />*/}
-
-        {/* Workshop Sections - Matching React order exactly */}
-        <Wave
-          width="100%"
-          height="auto"
-          fill={customColors.colorOfflineWorkshop}
-          style={{
-            transform: "scaleY(-1) translateY(-2px)",
-            marginTop: "-4px",
-            backgroundColor: token.colorPrimary,
-          }}
-        />
-        <OfflineWorkshop
-          padding={homeViewPadding}
-          backgroundColor={customColors.colorOfflineWorkshop}
-        />
+        {/* Presentation Section */}
         <OnlineWorkshop
           padding={homeViewPadding}
           backgroundColor={customColors.colorAction}
         />
-        <CompetitionsList
-          padding={homeViewPadding}
-          backgroundColor={token.colorPrimary}
-        />
-
-        {/*Sponsors Section*/}
-        {/*<Sponsors*/}
-        {/*  padding={homeViewPadding}*/}
-        {/*  backgroundColor={customColors.colorOfflineWorkshop}*/}
-        {/*/>*/}
-        <Wave width="100%" height="auto" fill={token.colorPrimary} />
+        <Wave width="100%" height="auto" fill={customColors.colorAction} />
 
         {/* About Us Section */}
         <AboutUs padding={homeViewPadding} backgroundColor={"transparent"} />

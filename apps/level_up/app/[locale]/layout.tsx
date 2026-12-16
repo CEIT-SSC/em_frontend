@@ -10,7 +10,6 @@ import AntDesignProvider from "components/providers/AntDesignProvider";
 import Providers from "components/Providers";
 import { routing } from "lib/routing";
 import StoreProvider from "components/providers/StoreProvider";
-import GoftinoProvider from "components/providers/GoftinoProvider";
 
 // Font definitions
 const estedad = localFont({
@@ -133,8 +132,11 @@ export async function generateMetadata({
 }) {
   const { locale } = await params;
 
-  const title = locale === "fa" ? "لول‌آپ" : "LevelUp";
-  const description = locale === "fa" ? "لول‌آپ - ۱۴۰۴" : "LevelUp - 2025";
+  const title = locale === "fa" ? "آینده وب" : "Future of Web";
+  const description =
+    locale === "fa"
+      ? "آینده وب - وبینار «وب به کجا می‌رود؟» (۱۴۰۵)"
+      : "Future of Web - Webinar: Where Is the Web Going? (2026)";
 
   return {
     title,
@@ -166,7 +168,7 @@ export default async function LocaleLayout({
         <StoreProvider>
           <ThemeProvider
             defaultTheme="light"
-            enableSystem={true}
+            enableSystem={false}
             attribute={["data-theme", "class"]}
           >
             <SoundProvider>
@@ -174,7 +176,6 @@ export default async function LocaleLayout({
                 <NextIntlClientProvider messages={messages}>
                   <AuthProvider>
                     <AntDesignProvider direction={direction}>
-                      <GoftinoProvider />
                       <Providers>{children}</Providers>
                     </AntDesignProvider>
                   </AuthProvider>

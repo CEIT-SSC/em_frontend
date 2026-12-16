@@ -8,13 +8,22 @@ const withBundleAnalyzer = require("@next/bundle-analyzer")({
 
 const nextConfig: NextConfig = {
   env: {
-    GAME_CRAFT_SSC_EVENT_ID: process.env.GAME_CRAFT_SSC_EVENT_ID,
+    GAME_CRAFT_SSC_EVENT_ID: process.env.GAME_CRAFT_SSC_EVENT_ID || "202610",
   },
   transpilePackages: ["@ssc/ui", "@ssc/utils", "@ssc/core"],
   images: {
     // The SSC API resolves to the Docker host in our deployment environment.
     dangerouslyAllowLocalIP: true,
-    domains: ["api.ceit-ssc.ir"],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "api.ceit-ssc.ir",
+      },
+      {
+        protocol: "http",
+        hostname: "api.ceit-ssc.ir",
+      },
+    ],
   },
 };
 

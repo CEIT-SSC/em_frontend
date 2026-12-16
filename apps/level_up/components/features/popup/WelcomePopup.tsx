@@ -17,7 +17,7 @@ const WelcomePopup = () => {
   useEffect(() => {
     // Check if 24 hours have passed since last popup was shown
     const lastShownTimestamp = localStorage.getItem(
-      "gamecraft-welcome-popup-last-shown"
+      "futureweb-welcome-popup-last-shown"
     );
     const now = Date.now();
     const twentyFourHours = 24 * 60 * 60 * 1000; // 24 hours in milliseconds
@@ -49,7 +49,7 @@ const WelcomePopup = () => {
     setIsVisible(false);
     // Save current timestamp so popup shows again after 24 hours
     localStorage.setItem(
-      "gamecraft-welcome-popup-last-shown",
+      "futureweb-welcome-popup-last-shown",
       Date.now().toString()
     );
   };

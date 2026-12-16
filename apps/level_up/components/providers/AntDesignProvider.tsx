@@ -23,7 +23,7 @@ const lightTheme = {
     colorAction: customColors.colorAction,
     colorOfflineWorkshop: customColors.colorOfflineWorkshop,
     colorInfo: customColors.colorPrimary,
-    colorSuccess: customColors.colorAction,
+    colorSuccess: "#0D9488",
     colorWarning: "#F59E0B",
     colorError: "#EF4444",
     colorBgBase: "#FFFFFF",
@@ -40,8 +40,8 @@ const lightTheme = {
     },
     Button: {
       colorPrimary: customColors.colorPrimary,
-      colorPrimaryHover: "#2A2A68",
-      colorPrimaryActive: "#15153A",
+      colorPrimaryHover: "#30356B",
+      colorPrimaryActive: "#181A36",
     },
     Layout: {
       headerBg: customColors.colorPrimary,

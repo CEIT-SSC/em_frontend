@@ -3,8 +3,6 @@
 import { Button, Drawer, Flex, Switch, theme } from "antd";
 import { useTranslations, useLocale } from "next-intl";
 import { usePathname } from "next/navigation";
-import { MoonFilled, SunFilled } from "@ant-design/icons";
-import { useTheme } from "next-themes";
 import { useMainNavigations } from "../../lib/config/navigation";
 import { useAuth } from "../../lib/hooks/useAuth";
 import { useRouter } from "lib/navigation";
@@ -24,7 +22,6 @@ export default function AppDrawer({ open, toggleDrawerOpen }: MainDrawerProps) {
   const mainNavigations = useMainNavigations();
   const pathname = usePathname();
   const { token } = useToken();
-  const { theme, setTheme } = useTheme();
   const { isAuthenticated, user, logout } = useAuth();
   const router = useRouter();
 
@@ -97,13 +94,6 @@ export default function AppDrawer({ open, toggleDrawerOpen }: MainDrawerProps) {
               width: "100%",
             }}
           >
-            <Button
-              type="text"
-              shape="circle"
-              onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-              size="large"
-              icon={theme === "dark" ? <MoonFilled /> : <SunFilled />}
-            />
             <Switch
               checkedChildren="En"
               unCheckedChildren="Fa"

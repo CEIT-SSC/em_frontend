@@ -3,8 +3,6 @@
 import { Button, Drawer, Flex, Switch, theme } from "antd";
 import { useTranslations, useLocale } from "next-intl";
 import { DashboardNavigationCard } from "./DashboardNavigationCard";
-import { MoonFilled, SunFilled } from "@ant-design/icons";
-import { useTheme } from "next-themes";
 import { useRouter, usePathname } from "next/navigation";
 
 const { useToken } = theme;
@@ -21,13 +19,8 @@ export function DashboardDrawer({
   const t = useTranslations();
   const locale = useLocale();
   const { token } = useToken();
-  const { theme, setTheme } = useTheme();
   const router = useRouter();
   const pathname = usePathname();
-
-  const toggleTheme = () => {
-    setTheme(theme === "dark" ? "light" : "dark");
-  };
 
   const toggleLanguage = () => {
     const newLocale = locale === "fa" ? "en" : "fa";
@@ -71,13 +64,6 @@ export function DashboardDrawer({
             zIndex: 2,
           }}
         >
-          <Button
-            type="text"
-            shape="circle"
-            onClick={() => toggleTheme()}
-            size="large"
-            icon={theme === "dark" ? <MoonFilled /> : <SunFilled />}
-          />
           <Switch
             checkedChildren="En"
             unCheckedChildren="Fa"

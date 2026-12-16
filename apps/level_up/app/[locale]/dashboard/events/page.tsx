@@ -77,8 +77,8 @@ export default function EventsPage() {
               isPurchased={true}
               workshopImage={
                 item.type === PresentationType.WORKSHOP
-                  ? "/images/SuperMario.jpg"
-                  : "/images/Luigi.jpg"
+                  ? "/images/course.png"
+                  : "/images/webinar-poster.jpg"
               }
             />
           </Col>
